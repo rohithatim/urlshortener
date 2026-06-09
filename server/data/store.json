@@ -1,0 +1,58 @@
+{
+  "counter": 916132837,
+  "links": {
+    "100001": {
+      "code": "100001",
+      "longUrl": "https://apple.com/",
+      "createdAt": "2026-06-08T19:26:30.677Z",
+      "expiresAt": null,
+      "clickCount": 0,
+      "recentClicks": []
+    },
+    "100003": {
+      "code": "100003",
+      "longUrl": "https://tuf.com/",
+      "createdAt": "2026-06-08T20:19:14.978Z",
+      "expiresAt": null,
+      "clickCount": 1,
+      "recentClicks": [
+        {
+          "timestamp": "2026-06-08T20:19:16.920Z",
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": "direct"
+        }
+      ]
+    },
+    "100004": {
+      "code": "100004",
+      "longUrl": "https://samsung.com/",
+      "createdAt": "2026-06-08T20:19:25.255Z",
+      "expiresAt": null,
+      "clickCount": 1,
+      "recentClicks": [
+        {
+          "timestamp": "2026-06-08T20:19:26.600Z",
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": "direct"
+        }
+      ]
+    },
+    "rohit": {
+      "code": "rohit",
+      "longUrl": "https://apple.com/",
+      "createdAt": "2026-06-08T19:11:59.702Z",
+      "expiresAt": "2026-06-09T19:11:59.697Z",
+      "clickCount": 1,
+      "recentClicks": [
+        {
+          "timestamp": "2026-06-08T19:12:12.061Z",
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": "direct"
+        }
+      ]
+    }
+  }
+}
